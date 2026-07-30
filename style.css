@@ -1,0 +1,12 @@
+/* Estilo padrão do link */
+a {
+  color: #0066cc;            /* Cor do texto do link */
+  text-decoration: none;     /* Tira o sublinhado padrão */
+  font-weight: bold;         /* Deixa o texto em negrito */
+}
+
+/* Efeito ao passar o mouse por cima (hover) */
+a:hover {
+  color: #004080;            /* Muda para um azul mais escuro */
+  text-decoration: underline; /* Coloca o sublinhado de volta */
+}
